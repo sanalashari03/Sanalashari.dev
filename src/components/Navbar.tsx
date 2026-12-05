@@ -74,9 +74,9 @@ export function Navbar() {
   return (
     <header className="relative z-50">
       {/* Desktop Navbar */}
-      <div className={`glass-nav fixed top-0 hidden w-full transition-[background-color,box-shadow] duration-300 md:block ${scrolled ? "!bg-[#07090d]/85 shadow-[0_12px_40px_rgba(0,0,0,0.5)]" : ""}`}>
-        <div className="mx-auto flex max-w-screen-2xl items-center justify-between px-5 md:px-10 lg:px-32">
-          <p className={`dm-sans font-bold tracking-wide text-white transition-all duration-300 ${scrolled ? "py-3.5 text-xl lg:text-2xl" : "py-5 text-2xl lg:text-[28px]"}`}>
+      <div className={`glass-nav fixed top-0 hidden w-full transition-[background-color,box-shadow] duration-300 lg:block ${scrolled ? "!bg-[#07090d]/85 shadow-[0_12px_40px_rgba(0,0,0,0.5)]" : ""}`}>
+        <div className="mx-auto flex max-w-screen-2xl items-center justify-between px-5 lg:px-10 2xl:px-32">
+          <p className={`dm-sans whitespace-nowrap font-bold tracking-wide text-white transition-all duration-300 ${scrolled ? "py-3.5 text-xl lg:text-2xl" : "py-5 text-2xl lg:text-[28px]"}`}>
             <Link href="/" className="transition-opacity hover:opacity-90">
               {t.nav.brand}
             </Link>
@@ -84,7 +84,7 @@ export function Navbar() {
 
           <nav
             aria-label={t.nav.mainNav}
-            className="flex items-center gap-5 lg:gap-9"
+            className="flex items-center gap-5 xl:gap-8"
           >
             {DESKTOP_LINKS.map((item) => {
               const isActive =
@@ -95,7 +95,7 @@ export function Navbar() {
                 <div key={item.href} className={`group relative transition-all duration-300 ${scrolled ? "py-4" : "py-6"}`}>
                   <Link
                     href={item.href}
-                    className={`text-[15px] transition-colors lg:text-lg ${
+                    className={`whitespace-nowrap text-[15px] transition-colors xl:text-lg ${
                       isActive ? "font-semibold text-white" : "text-white/85 hover:text-white"
                     }`}
                   >
@@ -125,7 +125,7 @@ export function Navbar() {
       </div>
 
       {/* Mobile Top Bar */}
-      <div className="glass-nav fixed top-0 flex w-full items-center justify-between border-b border-white/10 px-4 py-3.5 md:hidden">
+      <div className="glass-nav fixed top-0 flex w-full items-center justify-between border-b border-white/10 px-4 py-3.5 lg:hidden">
         <p className="dm-sans text-lg font-bold tracking-wide text-white">
           <Link href="/">{t.nav.brand}</Link>
         </p>
@@ -155,7 +155,7 @@ export function Navbar() {
       {/* Mobile Drawer Backdrop */}
       {mobileOpen && (
         <div
-          className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm md:hidden"
+          className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm lg:hidden"
           onClick={() => setMobileOpen(false)}
           aria-hidden="true"
         />
@@ -164,7 +164,7 @@ export function Navbar() {
       {/* Mobile Drawer */}
       <aside
         aria-label={t.nav.mobileNav}
-        className={`fixed left-0 top-0 z-50 h-full w-72 rtl:left-auto rtl:right-0 rtl:border-l rtl:border-r-0 overflow-y-auto border-r border-white/10 bg-[#0b0e13]/90 backdrop-blur-xl shadow-[0_8px_40px_rgba(0,0,0,0.5)] transition-transform duration-300 md:hidden ${
+        className={`fixed left-0 top-0 z-50 h-full w-72 rtl:left-auto rtl:right-0 rtl:border-l rtl:border-r-0 overflow-y-auto border-r border-white/10 bg-[#0b0e13]/90 backdrop-blur-xl shadow-[0_8px_40px_rgba(0,0,0,0.5)] transition-transform duration-300 lg:hidden ${
           mobileOpen ? "translate-x-0" : "-translate-x-full rtl:translate-x-full"
         }`}
       >
