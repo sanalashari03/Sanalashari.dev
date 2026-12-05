@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
+import { PROFILE } from "@/data/profile";
 
 /**
  * Contact form endpoint — delivers every inquiry to Sana's Gmail.
@@ -19,7 +20,7 @@ import nodemailer from "nodemailer";
 export const runtime = "nodejs";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const SITE = "sanalashari.dev";
+const SITE = PROFILE.siteUrl.replace(/^https?:\/\//, "");
 
 // Light in-memory rate limit: 3 messages per 10 minutes per IP.
 const hits = new Map<string, number[]>();

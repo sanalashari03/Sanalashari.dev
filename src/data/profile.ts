@@ -49,7 +49,13 @@ export const PROFILE = {
   whatsappUrl:
     "https://wa.me/966592363362?text=" + encodeURIComponent("Hi Sana, I found your portfolio and would like to discuss a project."),
   location: "Pakistan · Available for international projects",
-  siteUrl: "https://sanalashari.dev",
+  // Live address. Set NEXT_PUBLIC_SITE_URL (e.g. https://sanalashari.dev) once a custom domain is connected;
+  // otherwise Vercel's production domain is used automatically.
+  siteUrl:
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "https://sanalasharidev.vercel.app"),
   resumePdf: "/sana_lashari.pdf",
   // Drop an unwatermarked portrait at /public/images/profile.jpg and set this path when ready.
   avatarImage: "/images/profile.jpg" as string | null,

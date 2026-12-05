@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { PROFILE } from "@/data/profile";
 
 export const alt = "Sana Lashari — Full Stack Engineer & AI Engineer";
 export const size = { width: 1200, height: 630 };
@@ -22,7 +23,7 @@ export default function OpengraphImage() {
         }}
       >
         <div style={{ display: "flex", fontSize: 26, color: "#9ca3af", letterSpacing: 4, textTransform: "uppercase" }}>
-          sanalashari.dev
+          {PROFILE.siteUrl.replace(/^https?:\/\//, "")}
         </div>
         <div style={{ display: "flex", fontSize: 84, fontWeight: 700, marginTop: 24 }}>Sana Lashari</div>
         <div style={{ display: "flex", fontSize: 40, marginTop: 12, color: "#e5e7eb" }}>
