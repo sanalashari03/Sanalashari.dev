@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071118"/>
+      <stop offset="55%" stop-color="#0B1F2B"/>
+      <stop offset="100%" stop-color="#0D2F38"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.22" r="0.55">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#071118" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <rect x="96" y="74" width="1088" height="572" rx="22" fill="#09151E" stroke="#1E3A4A" stroke-width="2"/>
+  <rect x="96" y="74" width="1088" height="62" rx="22" fill="#0D1E29"/>
+  <text x="142" y="113" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="1">YEYO <tspan fill="#34D399">RENTAL</tspan></text>
+  <text x="420" y="112" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="15">Fleet Catalog</text>
+  <text x="560" y="112" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="15">Bookings</text>
+  <text x="670" y="112" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="15">Driver Portal</text>
+  <rect x="974" y="88" width="170" height="34" rx="17" fill="#10B981" fill-opacity="0.18" stroke="#34D399" stroke-opacity="0.5"/>
+  <text x="994" y="110" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="13" font-weight="600">rental.yeyocar.com</text>
+  <text x="142" y="218" fill="#34D399" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2">MOBILITY &amp; VEHICLE RENTAL PLATFORM</text>
+  <text x="142" y="274" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="42" font-weight="800">Fleet Booking &amp;</text>
+  <text x="142" y="324" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="42" font-weight="800">Rental Operations</text>
+  <text x="142" y="366" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="17">Seamless vehicle reservations, driver verification, and real-time fleet dispatch.</text>
+  <rect x="142" y="408" width="1002" height="196" rx="16" fill="#0D1C26" stroke="#1E3A4A" stroke-width="1.5"/>
+  <rect x="172" y="438" width="290" height="136" rx="12" fill="#112430" stroke="#244759"/>
+  <text x="196" y="474" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="13" font-weight="700">BOOKING ENGINE</text>
+  <text x="196" y="508" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Instant Reservations</text>
+  <text x="196" y="542" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Date selection, rates &amp; availability</text>
+  <rect x="498" y="438" width="290" height="136" rx="12" fill="#112430" stroke="#244759"/>
+  <text x="522" y="474" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="13" font-weight="700">FLEET MANAGEMENT</text>
+  <text x="522" y="508" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Category &amp; Dispatch</text>
+  <text x="522" y="542" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Vehicle tracking &amp; status control</text>
+  <rect x="824" y="438" width="290" height="136" rx="12" fill="#112430" stroke="#244759"/>
+  <text x="848" y="474" fill="#FBBF24" font-family="system-ui, sans-serif" font-size="13" font-weight="700">DRIVER &amp; API SYNC</text>
+  <text x="848" y="508" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Verified Mobility</text>
+  <text x="848" y="542" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Check My Driver &amp; corporate flows</text>
+</svg>

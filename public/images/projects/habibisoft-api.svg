@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070C14"/>
+      <stop offset="55%" stop-color="#0D192B"/>
+      <stop offset="100%" stop-color="#0F2A3E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.2" r="0.6">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#070C14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <g opacity="0.16" stroke="#94A3B8" stroke-width="1">
+    <path d="M0 144H1280M0 288H1280M0 432H1280M0 576H1280"/>
+    <path d="M256 0V720M512 0V720M768 0V720M1024 0V720"/>
+  </g>
+  <rect x="96" y="74" width="1088" height="572" rx="22" fill="#0B1320" stroke="#334155" stroke-width="2"/>
+  <rect x="96" y="74" width="1088" height="58" rx="22" fill="#111C2E"/>
+  <circle cx="138" cy="103" r="7" fill="#F87171"/>
+  <circle cx="164" cy="103" r="7" fill="#FBBF24"/>
+  <circle cx="190" cy="103" r="7" fill="#34D399"/>
+  <rect x="240" y="89" width="520" height="28" rx="14" fill="#0A1220" stroke="#1E293B"/>
+  <text x="264" y="108" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14" font-weight="600">https://api.habibisoft.ae/Authentication/index</text>
+  <rect x="1036" y="89" width="116" height="28" rx="14" fill="#10B981" fill-opacity="0.15" stroke="#10B981" stroke-opacity="0.4"/>
+  <text x="1062" y="108" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="13" font-weight="700">HTTPS · JWT</text>
+  <rect x="136" y="168" width="470" height="438" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="168" y="218" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2">HABIBISOFT CLOUD API GATEWAY</text>
+  <text x="168" y="264" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="30" font-weight="700">Authentication Service</text>
+  <text x="168" y="298" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="15">Token issuance, role-based permissions &amp; multi-tenant</text>
+  <text x="168" y="320" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="15">REST API access for HabibiPOS &amp; Retail Suite.</text>
+  <rect x="168" y="358" width="406" height="58" rx="10" fill="#1E293B" fill-opacity="0.7" stroke="#334155"/>
+  <rect x="184" y="375" width="58" height="24" rx="6" fill="#10B981" fill-opacity="0.2"/>
+  <text x="195" y="392" fill="#6EE7B7" font-family="monospace" font-size="13" font-weight="700">POST</text>
+  <text x="256" y="392" fill="#E2E8F0" font-family="monospace" font-size="14">/api/v1/auth/token</text>
+  <rect x="168" y="432" width="406" height="58" rx="10" fill="#1E293B" fill-opacity="0.7" stroke="#334155"/>
+  <rect x="184" y="449" width="58" height="24" rx="6" fill="#38BDF8" fill-opacity="0.2"/>
+  <text x="195" y="466" fill="#7DD3FC" font-family="monospace" font-size="13" font-weight="700">POST</text>
+  <text x="256" y="466" fill="#E2E8F0" font-family="monospace" font-size="14">/api/v1/auth/refresh</text>
+  <rect x="168" y="506" width="406" height="58" rx="10" fill="#1E293B" fill-opacity="0.7" stroke="#334155"/>
+  <rect x="184" y="523" width="58" height="24" rx="6" fill="#A78BFA" fill-opacity="0.2"/>
+  <text x="199" y="540" fill="#DDD6FE" font-family="monospace" font-size="13" font-weight="700">GET</text>
+  <text x="256" y="540" fill="#E2E8F0" font-family="monospace" font-size="14">/api/v1/auth/verify-session</text>
+  <rect x="634" y="168" width="510" height="438" rx="16" fill="#090E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="666" y="212" fill="#94A3B8" font-family="monospace" font-size="13" font-weight="700">RESPONSE · 200 OK · APPLICATION/JSON</text>
+  <line x1="666" y1="232" x2="1112" y2="232" stroke="#1E293B"/>
+  <text x="666" y="272" fill="#94A3B8" font-family="monospace" font-size="16">{</text>
+  <text x="692" y="308" fill="#7DD3FC" font-family="monospace" font-size="16">"status": <tspan fill="#6EE7B7">"authenticated"</tspan>,</text>
+  <text x="692" y="344" fill="#7DD3FC" font-family="monospace" font-size="16">"tokenType": <tspan fill="#6EE7B7">"Bearer"</tspan>,</text>
+  <text x="692" y="380" fill="#7DD3FC" font-family="monospace" font-size="16">"scope": <tspan fill="#FDE68A">["pos:read", "pos:write", "sync"]</tspan>,</text>
+  <text x="692" y="416" fill="#7DD3FC" font-family="monospace" font-size="16">"tenant": <tspan fill="#6EE7B7">"habibisoft-enterprise-uae"</tspan>,</text>
+  <text x="692" y="452" fill="#7DD3FC" font-family="monospace" font-size="16">"expiresIn": <tspan fill="#C4B5FD">3600</tspan>,</text>
+  <text x="692" y="488" fill="#7DD3FC" font-family="monospace" font-size="16">"rbac": <tspan fill="#6EE7B7">true</tspan></text>
+  <text x="666" y="524" fill="#94A3B8" font-family="monospace" font-size="16">}</text>
+  <rect x="666" y="550" width="210" height="32" rx="8" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.35"/>
+  <text x="684" y="571" fill="#BAE6FD" font-family="system-ui, sans-serif" font-size="13" font-weight="600">REST API · Auth Gateway</text>
+</svg>

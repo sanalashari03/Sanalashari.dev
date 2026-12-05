@@ -1,0 +1,348 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Theme: "Graphite & Glacier"
+ * Derived from the reference's monochrome frosted-glass identity:
+ * cool blue-black base, frosted white glass surfaces, a faint deep-petrol
+ * ambient light, and one "glacier aqua" accent reserved for ACTIONS only:
+ * primary buttons, the hero role highlight, links, active nav, focus rings.
+ * Everything else stays graphite + white, so the call-to-action always stands out.
+ */
+:root {
+  --bg: 7 9 13; /* #07090D  graphite blue-black */
+  --petrol: 18 70 84; /* #124654  ambient light only */
+  --accent: 110 196 204; /* #6EC4CC  glacier aqua */
+  --accent-soft: 178 225 229; /* #B2E1E5  glacier, light */
+  --mint: 74 222 128; /* #4ADE80  status dot */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth !important;
+    background-color: rgb(var(--bg));
+    color: #ffffff;
+  }
+
+  body {
+    background-color: rgb(var(--bg));
+    color: #e5e7eb;
+    font-family: var(--font-open-sans), system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: rgb(var(--accent) / 0.45);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent-soft));
+    outline-offset: 3px;
+  }
+}
+
+.dm-sans {
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* Outlined display text — transparent fill with a white stroke (reference style) */
+.text-outline {
+  color: rgb(var(--bg));
+  text-shadow:
+    1px 1px 0 #ffffff,
+    -1px 1px 0 #ffffff,
+    1px -1px 0 #ffffff,
+    -1px -1px 0 #ffffff;
+}
+
+.site-canvas {
+  background-color: rgb(var(--bg));
+  background-image:
+    radial-gradient(ellipse 70% 50% at 90% 95%, rgb(var(--petrol) / 0.42), transparent 62%),
+    radial-gradient(ellipse 60% 45% at 5% 55%, rgb(var(--petrol) / 0.18), transparent 60%),
+    radial-gradient(ellipse 70% 40% at 50% 0%, rgba(30, 41, 59, 0.45), transparent 65%);
+  background-attachment: scroll;
+}
+
+.glass-nav {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  background-color: rgb(var(--bg) / 0.55);
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.03));
+  box-shadow:
+    inset 0 -1px 0 rgba(255, 255, 255, 0.06),
+    0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.glass-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background-color: rgba(255, 255, 255, 0.02);
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.glass-card::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  background-image: radial-gradient(420px circle at 100% 0%, rgba(255, 255, 255, 0.07), transparent 48%);
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 18px 44px rgba(0, 0, 0, 0.4);
+}
+
+.glass-card:hover::before {
+  opacity: 1;
+}
+
+/* Primary action button — frosted white glass, as on the reference */
+.glass-pill-btn {
+  background-color: rgba(255, 255, 255, 0.06);
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.06));
+  box-shadow:
+    inset 0 0 0.5px rgba(255, 255, 255, 0.55),
+    inset 0 0 20px rgba(255, 255, 255, 0.18),
+    0 10px 22px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition:
+    box-shadow 0.25s ease,
+    background-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.glass-pill-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  box-shadow:
+    inset 0 0 0.5px rgba(255, 255, 255, 0.7),
+    inset 0 0 22px rgba(255, 255, 255, 0.24),
+    0 0 0 1px rgba(255, 255, 255, 0.25),
+    0 12px 26px rgba(0, 0, 0, 0.35);
+}
+
+.pattern-lattice {
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 28px 28px, 56px 56px, 56px 56px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .glass-card,
+  .glass-card:hover {
+    transform: none;
+  }
+}
+
+/* ---------- Arabic / right-to-left ---------- */
+html[lang="ar"] body,
+html[lang="ar"] .dm-sans {
+  font-family: var(--font-arabic), var(--font-dm-sans), system-ui, sans-serif;
+}
+
+/* Almarai ships 300/400/700/800 — map semibold to bold so Arabic headings stay crisp */
+html[lang="ar"] .font-semibold {
+  font-weight: 700;
+}
+
+html[lang="ar"] body {
+  line-height: 1.7;
+}
+
+html[lang="ar"] .tracking-widest,
+html[lang="ar"] [class*="tracking-[0."] {
+  letter-spacing: 0 !important; /* Arabic letters must stay joined */
+}
+
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+@media (min-width: 768px) {
+  [dir="rtl"] .md\:text-left {
+    text-align: right;
+  }
+}
+
+[dir="rtl"] .border-l {
+  border-left-width: 0;
+  border-right-width: 1px;
+}
+
+/* ---------- Technology slider ---------- */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee 50s linear infinite;
+}
+
+.marquee-track.marquee-reverse {
+  animation-direction: reverse;
+  animation-duration: 55s;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+    width: auto;
+  }
+  .marquee-track > ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .marquee-track > ul + ul {
+    display: none;
+  }
+}
+
+/* ======================================================================
+   Final polish — conversion-focused accents & motion
+   ====================================================================== */
+
+/* Primary call-to-action: solid glacier gradient with dark text (highest contrast on the page) */
+.btn-primary {
+  color: #04262b;
+  background-image: linear-gradient(135deg, #b8ecef 0%, #7fd8de 45%, #57bcc6 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 10px 28px rgb(var(--accent) / 0.28);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.06);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    0 14px 36px rgb(var(--accent) / 0.42);
+}
+
+/* Soft gradient for the solid word in section headings */
+.text-gradient {
+  background-image: linear-gradient(90deg, #ffffff 0%, #f1f3f5 55%, #c9ced6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+[dir="rtl"] .text-gradient {
+  background-image: linear-gradient(270deg, #ffffff 0%, #f1f3f5 55%, #c9ced6 100%);
+}
+
+/* Mouse-following light on every glass card (position set by <Spotlight />) */
+.glass-card::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, -20%), rgba(255, 255, 255, 0.06), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.glass-card:hover::after {
+  opacity: 1;
+}
+
+/* Slowly drifting background glows */
+@keyframes drift-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-6%, 8%, 0) scale(1.08);
+  }
+}
+
+@keyframes drift-b {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(7%, -6%, 0) scale(1.1);
+  }
+}
+
+.glow-a {
+  animation: drift-a 18s ease-in-out infinite;
+}
+
+.glow-b {
+  animation: drift-b 22s ease-in-out infinite;
+}
+
+/* Rotating hero role */
+@keyframes role-in {
+  from {
+    opacity: 0;
+    transform: translateY(60%);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.role-in {
+  display: inline-block;
+  animation: role-in 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glow-a,
+  .glow-b,
+  .role-in {
+    animation: none;
+  }
+}
+
+/* Arabic pages: no forced uppercase (keeps "DevOps", "GitHub" readable) */
+html[lang="ar"] .uppercase {
+  text-transform: none;
+}
