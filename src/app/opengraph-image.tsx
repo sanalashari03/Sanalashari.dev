@@ -15,7 +15,8 @@ export default function OpengraphImage() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px",
-          background: "radial-gradient(ellipse at 85% 90%, rgba(18,70,84,0.7), transparent 60%), #07090d",
+          backgroundColor: "#07090d",
+          backgroundImage: "radial-gradient(ellipse at 85% 90%, rgba(18,70,84,0.7), transparent 60%)",
           color: "white",
           fontFamily: "sans-serif",
         }}
@@ -31,7 +32,7 @@ export default function OpengraphImage() {
           {["React.js", "Next.js", "TypeScript", "Laravel", "AI Integrations"].map((t) => (
             <div
               key={t}
-              style={{ display: "flex", border: "1px solid rgba(178,225,229,0.45)", borderRadius: 999, padding: "10px 22px", fontSize: 24 }}
+              style={{ display: "flex", border: "1px solid rgba(255,255,255,0.3)", borderRadius: 999, padding: "10px 22px", fontSize: 24 }}
             >
               {t}
             </div>
